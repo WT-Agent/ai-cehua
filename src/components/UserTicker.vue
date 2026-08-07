@@ -3,7 +3,7 @@
     <div class="ticker-wrapper">
       <div v-for="(item, index) in tickerItems" :key="index" class="ticker-item">
         <span>{{ item.text }}</span>
-        <span style="color: var(--success-color); font-weight: bold;">[策划生成完成]</span>
+        <span style="color: var(--success-color); font-weight: bold;">[生成成功]</span>
       </div>
     </div>
   </div>
@@ -13,10 +13,10 @@
 import { ref } from 'vue';
 
 const tickerItems = ref([
-  { text: '用户 137****9021 完成了新茶饮品牌夏日跨界联名快闪活动策划' },
-  { text: '用户 176****3819 完成了智能硬件新品全网上市发布与种草全案' },
-  { text: '用户 188****1029 完成了快消品双11线上整合营销与裂变玩法设计' },
-  { text: '用户 132****6671 完成了新能源车展线下互动体验展台全案' },
-  { text: '用户 155****4928 完成了连锁餐饮品牌十周年庆典活动策划' },
+  { text: '用户 135****4829 成功生成了文案' },
+  { text: '用户 173****9238 成功合成了图像' },
+  { text: '用户 189****1102 成功解析了数据' },
+  { text: '用户 130****8739 成功翻译了内容' },
+  { text: '用户 152****2394 成功生成了朋友圈文案' },
 ]);
 </script>
